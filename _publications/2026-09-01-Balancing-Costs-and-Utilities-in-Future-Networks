@@ -8,5 +8,5 @@ date: 2026-09-01
 venue: "IEEE Transactions on Network and Service Management"
 paperurl: "https://arxiv.org/abs/2504.16480"
 bibtexurl: "/files/cites/datar2026balancing.bib"
-citation: "Mandar Datar, Mattia Merluzzi. (2026). &quot;Balancing Costs and Utilities in Future Networks via Market Equilibrium with Externalities.&quot; <i>IEEE Transactions on Network and Service Management</i>, vol. 23, pp. 7605–7621, 2026. DOI: <a href='https://doi.org/10.1109/TNSM.2026.3733169'>10.1109/TNSM.2026.3733169</a>."
+citation: "<b>Mandar Datar</b>, Mattia Merluzzi. (2026). &quot;Balancing Costs and Utilities in Future Networks via Market Equilibrium with Externalities.&quot; <i>IEEE Transactions on Network and Service Management</i>, vol. 23, pp. 7605–7621. DOI: <a href='https://doi.org/10.1109/TNSM.2026.3733169'>10.1109/TNSM.2026.3733169</a>."
 ---

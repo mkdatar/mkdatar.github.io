@@ -8,5 +8,5 @@ date: 2023-06-13
 venue: "European Control Conference (ECC)"
 paperurl: "https://hal.inria.fr/hal-03816949/document"
 bibtexurl: "/files/cites/taisant2023learning.bib"
-citation: "Raphaël Taisant, Mandar Datar, Hélène Le Cadre, Eitan Altman. (2023). &quot;Learning Market Equilibria Using Performative Prediction: Balancing Efficiency and Privacy.&quot; <i>ECC</i>, Bucharest, Romania."
+citation: "Raphaël Taisant, <b>Mandar Datar</b>, Hélène Le Cadre, Eitan Altman. (2023). &quot;Learning Market Equilibria Using Performative Prediction: Balancing Efficiency and Privacy.&quot; <i>2023 European Control Conference (ECC)</i>, pp. 1–8. Bucharest, Romania. DOI: <a href='https://doi.org/10.23919/ECC57647.2023.10178247'>10.23919/ECC57647.2023.10178247</a>."
 ---
